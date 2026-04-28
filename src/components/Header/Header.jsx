@@ -17,23 +17,24 @@ function Header() {
   useEffect(() => {
     const sectionIds = navigation.map((item) => item.href.slice(1));
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(`#${entry.target.id}`);
-          }
-        });
-      },
-      { threshold: 0.3, rootMargin: "-80px 0px -40% 0px" }
-    );
+    const handleScroll = () => {
+      const scrollY = window.scrollY;
+      const offset = 120;
 
-    sectionIds.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
+      let current = sectionIds[0];
+      for (const id of sectionIds) {
+        const section = document.getElementById(id);
+        if (section && section.offsetTop <= scrollY + offset) {
+          current = id;
+        }
+      }
+      setActiveSection(`#${current}`);
+    };
 
-    return () => observer.disconnect();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const handleNavClick = () => setMenuOpen(false);
