@@ -17,6 +17,17 @@ function About() {
           <div className="about__text reveal-left">
             <p className="about__intro">{personal.about.intro}</p>
 
+            <div className="about__courses">
+              <h3 className="about__courses-title">Relevant Coursework</h3>
+              <div className="about__courses-list">
+                {personal.about.courses.map((course, idx) => (
+                  <span key={idx} className="about__course-pill">
+                    {course}
+                  </span>
+                ))}
+              </div>
+            </div>
+
             <div className="about__strengths">
               <h3 className="about__strengths-title">Core Strengths</h3>
               <ul className="about__strengths-list">
