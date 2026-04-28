@@ -1,24 +1,33 @@
 const personal = {
   name: "Ayishah",
-  tagline: "Computer Science Student & Technical Services Provider",
+  tagline: "Computer Science Student",
   logo: "AY",
-  headline: "Building Digital Solutions That Drive Results",
+  headline: "Building Solutions That Drive Results",
   valueProposition:
-    "I help businesses leverage technology to streamline operations, enhance their digital presence, and unlock growth through custom software, modern web solutions, and data-driven strategies.",
+    "I am a Computer Science student who has applied technical skills and creativity to projects throughout my university coursework. While I am seeking my first professional opportunity, my portfolio shows my ability to deliver modern web solutions, user-friendly interfaces, and data-driven applications. I am eager to contribute, learn, and grow as part of a team.",
   cta: {
     text: "Let's Work Together",
     link: "#contact",
   },
   about: {
     intro:
-      "I'm a Computer Science student passionate about solving real-world problems through technology. With a strong foundation in full-stack development, UI/UX design, and AI/ML, I bridge the gap between complex technical concepts and practical business solutions.",
+      "I am a final-year Computer Science student ready to start my professional career. Through my coursework and academic projects, I have built a strong foundation in full-stack development and UI/UX design. I enjoy learning new technologies and applying my skills to solve real problems. I am actively looking for opportunities to contribute and grow as part of a team.",
     strengths: [
       "Full-Stack Web Development (React, Node.js, Python)",
-      "UI/UX Design & Prototyping (Figma, Adobe XD)",
-      "Backend Architecture & Database Design (SQL, MongoDB)",
+      "UI/UX Design & Prototyping (Figma)",
+      "Backend Architecture & Database Design (SQL, MongoDB, Supabase)",
       "AI & Machine Learning (TensorFlow, scikit-learn)",
       "Problem Solving & Algorithmic Thinking",
     ],
+    courses: [
+      "Data Structures & Algorithms",
+      "Software Engineering",
+      "Web Development",
+      "Database Systems",
+      "User Experience Engineering",
+      "Artificial Intelligence",
+      "Generative and Agentic AI",
+    ]
   },
   contact: {
     email: "ayishah.c01@gmail.com",
