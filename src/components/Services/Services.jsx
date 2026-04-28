@@ -11,8 +11,8 @@ function Services() {
             My <span className="accent">Services</span>
           </h2>
           <p className="section-subtitle">
-            Technical solutions designed to help businesses grow, optimize, and
-            compete in the digital landscape.
+            Technical solutions to help businesses grow, optimize, and
+            compete online.
           </p>
         </div>
 

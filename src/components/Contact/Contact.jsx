@@ -27,10 +27,10 @@ function Contact() {
           <h2 className="section-title">
             Let's <span className="accent">Connect</span>
           </h2>
-          <p className="section-subtitle">
+          {/* <p className="section-subtitle">
             Have a project in mind or want to discuss how I can help your
-            business? Reach out — I'd love to hear from you.
-          </p>
+            business? Reach out, I would love to hear from you.
+          </p> */}
         </div>
 
         <div className="contact__grid">

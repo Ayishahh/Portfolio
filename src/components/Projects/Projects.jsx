@@ -8,11 +8,10 @@ function Projects() {
         <div className="section-header reveal">
           <span className="code-tag">// my work</span>
           <h2 className="section-title">
-            Featured <span className="accent">Projects</span>
+           Academic <span className="accent">Projects</span>
           </h2>
           <p className="section-subtitle">
-            Real-world solutions I've built to help businesses solve problems
-            and grow.
+            A selection of academic projects that showcase my skills across different domains.
           </p>
         </div>
 

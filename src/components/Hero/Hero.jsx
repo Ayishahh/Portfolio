@@ -71,7 +71,7 @@ function Hero() {
           </h1>
 
           <div className="hero__typewriter anim-fade-up anim-delay-2">
-            <span className="hero__typewriter-prefix">I'm a </span>
+            <span className="hero__typewriter-prefix">A </span>
             <span className="hero__typewriter-text">
               {roles[roleIndex].slice(0, charIndex)}
               <span className="hero__cursor">|</span>
@@ -82,7 +82,7 @@ function Hero() {
             {personal.valueProposition}
           </p>
 
-          <div className="hero__actions anim-fade-up anim-delay-4">
+          <div className="hero__actions anim-fade-up anim-delay-4"> 
             <a
               href={personal.cta.link}
               className="hero__btn hero__btn--primary"
