@@ -71,7 +71,9 @@ function Hero() {
           </h1>
 
           <div className="hero__typewriter anim-fade-up anim-delay-2">
-            <span className="hero__typewriter-prefix">A </span>
+            <span className="hero__typewriter-prefix">
+              {/^[aeiou]/i.test(roles[roleIndex]) && !/^(ui|ux|eu|uni|use|one)/i.test(roles[roleIndex]) ? "An " : "A "}
+            </span>
             <span className="hero__typewriter-text">
               {roles[roleIndex].slice(0, charIndex)}
               <span className="hero__cursor">|</span>
@@ -96,6 +98,9 @@ function Hero() {
             <a href="#projects" className="hero__btn hero__btn--outline">
               View Projects
             </a>
+            <a href="/cv.pdf" download className="hero__btn hero__btn--outline">
+              Download CV
+            </a>
           </div>
 
           <div className="hero__stats anim-fade-up anim-delay-5">
@@ -105,7 +110,7 @@ function Hero() {
             </div>
             <div className="hero__stat-divider" />
             <div className="hero__stat">
-              <span className="hero__stat-number">4</span>
+              <span className="hero__stat-number">3</span>
               <span className="hero__stat-label">Services Offered</span>
             </div>
             <div className="hero__stat-divider" />
