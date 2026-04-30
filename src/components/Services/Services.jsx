@@ -10,10 +10,6 @@ function Services() {
           <h2 className="section-title">
             My <span className="accent">Services</span>
           </h2>
-          <p className="section-subtitle">
-            Technical solutions to help businesses grow, optimize, and
-            compete online.
-          </p>
         </div>
 
         <div className="services__grid stagger-children">

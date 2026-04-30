@@ -5,7 +5,7 @@
 
 .services__grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -135,8 +135,25 @@
 }
 
 /* Responsive */
+@media (max-width: 1024px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services__card:last-child {
+    grid-column: 1 / -1;
+    max-width: 50%;
+    justify-self: center;
+  }
+}
+
 @media (max-width: 768px) {
   .services__grid {
     grid-template-columns: 1fr;
+  }
+
+  .services__card:last-child {
+    max-width: 100%;
+    justify-self: stretch;
   }
 }
