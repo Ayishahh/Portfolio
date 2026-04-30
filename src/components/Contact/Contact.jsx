@@ -2,21 +2,45 @@ import { useState } from "react";
 import personal from "../../data/personal";
 import "./Contact.css";
 
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/mojrqjgw";
+
 function Contact() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: "",
   });
+  const [status, setStatus] = useState("idle");
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const mailtoLink = `mailto:${personal.contact.email}?subject=Portfolio Inquiry from ${encodeURIComponent(formData.name)}&body=${encodeURIComponent(formData.message)}`;
-    window.location.href = mailtoLink;
+    setStatus("sending");
+
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+          _subject: `Portfolio Inquiry from ${formData.name}`,
+        }),
+      });
+
+      if (response.ok) {
+        setStatus("success");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
   };
 
   return (
@@ -150,9 +174,27 @@ function Contact() {
               />
             </div>
 
-            <button type="submit" className="contact__submit">
-              Send Message
-              <span className="contact__submit-arrow">→</span>
+            {status === "success" && (
+              <div className="contact__status contact__status--success">
+                Message sent successfully!
+              </div>
+            )}
+
+            {status === "error" && (
+              <div className="contact__status contact__status--error">
+                Something went wrong. Please try again or email me directly.
+              </div>
+            )}
+
+            <button
+              type="submit"
+              className="contact__submit"
+              disabled={status === "sending"}
+            >
+              {status === "sending" ? "Sending..." : "Send Message"}
+              {status !== "sending" && (
+                <span className="contact__submit-arrow">→</span>
+              )}
             </button>
           </form>
         </div>
