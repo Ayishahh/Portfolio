@@ -1,5 +1,4 @@
 import personal from "../../data/personal";
-import skills from "../../data/skills";
 import "./About.css";
 
 function About() {
@@ -16,7 +15,9 @@ function About() {
         <div className="about__grid">
           <div className="about__text reveal-left">
             <p className="about__intro">{personal.about.intro}</p>
+          </div>
 
+          <div className="about__details reveal-right">
             <div className="about__courses">
               <h3 className="about__courses-title">Relevant Coursework</h3>
               <div className="about__courses-list">
@@ -38,26 +39,6 @@ function About() {
                   </li>
                 ))}
               </ul>
-            </div>
-          </div>
-
-          <div className="about__skills reveal-right">
-            <h3 className="about__skills-heading">Technical Proficiency</h3>
-            <div className="about__skills-grid">
-              {skills.map((skill, index) => (
-                <div key={index} className="about__skill">
-                  <div className="about__skill-header">
-                    <span className="about__skill-name">{skill.name}</span>
-                    <span className="about__skill-pct">{skill.level}%</span>
-                  </div>
-                  <div className="about__skill-track">
-                    <div
-                      className="about__skill-fill"
-                      style={{ "--fill-width": `${skill.level}%` }}
-                    />
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </div>
