@@ -8,6 +8,7 @@ const projects = [
     title: "DentAssistAI - AI-Powered Dental Assistance Platform",
     category: "AI & Full-Stack",
     image: dentassist,
+    featured: true,
     objective:
       "Build a multi-portal dental assistance web app with role-based workflows for dentists, patients, and admins, using deep learning models to help with clinical diagnostics and treatment planning.",
     strategy:
@@ -18,12 +19,14 @@ const projects = [
       "Streamlined diagnostic workflow for dental professionals",
     ],
     technologies: ["React", "Supabase", "PyTorch", "FastAPI", "YOLOv8"],
+    github: null,
   },
   {
     id: 2,
     title: "RecipeHub - Recipe Sharing Community",
     category: "Full-Stack Web App",
     image: recipehub,
+    featured: true,
     objective:
       "Build a community-driven recipe sharing platform where users can browse, share, comment on, and rate recipes, creating an engaging and interactive experience.",
     strategy:
@@ -34,12 +37,14 @@ const projects = [
       "Category-based filtering and search functionality",
     ],
     technologies: ["React", "Express.js", "MongoDB", "Mongoose", "Node.js"],
+    github: null,
   },
   {
     id: 3,
     title: "Parallel SSSP - Shortest Path Algorithm on Dynamic Graphs",
     category: "High-Performance Computing",
     image: null,
+    featured: false,
     objective:
       "Parallelize the Single-Source Shortest Path (SSSP) updating algorithm on large-scale dynamic graphs to measure scalability and performance gains across different parallel computing approaches.",
     strategy:
@@ -50,12 +55,14 @@ const projects = [
       "Optimized graph partitioning with Metis to reduce inter-process communication",
     ],
     technologies: ["C++", "MPI", "OpenMP", "Metis"],
+    github: "https://github.com/Ayishahh/Parallelized-SSSP-Algorithm",
   },
   {
     id: 4,
     title: "FlexTrainer - Gym Management System",
     category: "Desktop Application",
     image: null,
+    featured: false,
     objective:
       "Build a gym management desktop application to handle member and trainer management, workout and diet planning, appointment scheduling, and administrative analytics.",
     strategy:
@@ -66,12 +73,14 @@ const projects = [
       "Admin analytics dashboard for tracking membership and revenue trends",
     ],
     technologies: ["C#", "Windows Forms", "SQL Server"],
+    github: "https://github.com/Ayishahh/FlexTrainer-dbms",
   },
   {
     id: 5,
     title: "Interplanetary File System - Distributed File Storage",
     category: "Systems & Data Structures",
     image: ipfs,
+    featured: false,
     objective:
       "Design and implement a file storage system in C++ that simulates distributed file management using data structures for efficient storage, retrieval, and organization.",
     strategy:
@@ -82,12 +91,14 @@ const projects = [
       "Simulated distributed storage across multiple virtual nodes",
     ],
     technologies: ["C++", "Data Structures", "Hash Tables", "B-Trees"],
+    github: "https://github.com/Ayishahh/IPFS-chord-ring-dht",
   },
   {
     id: 6,
     title: "English to Urdu - Neural Machine Translation (Vanilla RNN Research)",
     category: "AI & Machine Learning",
     image: null,
+    featured: false,
     objective:
       "Implement a neural machine translation system using a vanilla RNN architecture to translate English sentences into Urdu, showing what basic sequence-to-sequence models can and cannot do in language translation tasks.",
     strategy:
@@ -98,12 +109,14 @@ const projects = [
       "BLEU score evaluation provided insights into translation quality and areas for improvement",
     ],
     technologies: ["Python", "TensorFlow/PyTorch", "RNNs", "NLP", "BLEU Evaluation", "Sequence-to-Sequence Models"],
+    github: "https://github.com/Ayishahh/English-Urdu-Machine-Translation",
   },
   {
     id: 7,
     title: "Generative Variational Autoencoder (VAE) for Image Generation",
     category: "AI & Machine Learning",
     image: null,
+    featured: true,
     objective:
       "Design and implement a Variational Autoencoder (VAE) to generate realistic images from a learned latent space.",
     strategy:
@@ -114,6 +127,7 @@ const projects = [
       "Explored latent space manipulation to create variations of generated images",
     ],
     technologies: ["Python", "TensorFlow/PyTorch", "VAEs", "Image Generation", "Latent Space Manipulation"],
+    github: "https://github.com/Ayishahh/Generative-VAE",
   },
 ];
 

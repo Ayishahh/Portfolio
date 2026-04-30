@@ -127,7 +127,92 @@
   border: 1px solid rgba(34, 211, 238, 0.2);
   padding: 6px 14px;
   border-radius: var(--radius-sm);
+}
+
+.projects__card-badges {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.projects__github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.projects__github-link:hover {
+  color: var(--text-primary);
+  border-color: var(--border-light);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.projects__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--accent-light);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: color var(--transition-fast);
+}
+
+.projects__toggle:hover {
+  color: var(--text-primary);
+}
+
+.projects__toggle svg {
+  transition: transform var(--transition-fast);
+}
+
+.projects__more {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.projects__more-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 28px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.projects__more-toggle:hover {
+  color: var(--text-primary);
+  border-color: var(--border-light);
+}
+
+.projects__more-toggle svg {
+  transition: transform var(--transition-fast);
+}
+
+.projects__more .projects__list {
+  margin-top: 36px;
+  width: 100%;
 }
 
 /* Info */
