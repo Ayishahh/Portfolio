@@ -16,7 +16,6 @@ const personal = {
       "Full-Stack Web Development (React, Node.js, Python)",
       "UI/UX Design & Prototyping (Figma)",
       "Backend Architecture & Database Design (SQL, MongoDB, Supabase)",
-      "AI & Machine Learning (TensorFlow, scikit-learn)",
       "Problem Solving & Algorithmic Thinking",
     ],
     courses: [
